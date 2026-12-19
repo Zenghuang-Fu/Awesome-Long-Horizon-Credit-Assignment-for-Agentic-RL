@@ -122,6 +122,7 @@ Benchmarks, environments, and evaluation protocols for long-horizon agentic RL a
 | [Agent Lightning: Train ANY AI Agents with Reinforcement Learning](https://arxiv.org/abs/2508.03680) | Agent Lightning | 2025 | [Code](https://github.com/microsoft/agent-lightning) | arXiv |
 | [CARL: Criticality-Aware Agentic Reinforcement Learning](https://arxiv.org/abs/2512.04949) | CARL | 2025 | - | arXiv |
 | [SPA-RL: Reinforcing LLM Agents via Stepwise Progress Attribution](https://arxiv.org/abs/2505.20732) | SPA-RL | 2025 | [Code](https://github.com/WangHanLinHenry/SPA-RL-Agent) | arXiv |
+| [Teaching LLMs to Learn Tool Trialing and Execution through Environment Interaction](https://arxiv.org/abs/2601.12762) | ToolMaster | 2026 | [Code](https://github.com/NEUIR/ToolMaster) | arXiv |
 
 
 ### 5️⃣ Retrieval and Evidence-level Credit Assignment
